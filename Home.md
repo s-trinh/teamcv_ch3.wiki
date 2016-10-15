@@ -13,6 +13,12 @@ Use QtCreator:
 
 ---
 
+Visualize a ROS bag:
+* in one terminal run: `roscore`
+* in another terminal run: `rqt_bag`
+
+---
+
 Clone a specific branch:
 * git clone <the url of the regular repository>
 * list all the branches with: `git branch -a`
